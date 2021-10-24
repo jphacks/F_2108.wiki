@@ -9,3 +9,7 @@ https://jphacks.github.io/F_2108/reference/voice-tag-api
 ## 更新
 redocを利用し、ymlファイルからhtmlファイルを生成しています。ローカルでは`yarn ge-doc`で生成できます。
 PR毎にもGithub Actionsでビルドを行い、自動で生成ファイルをコミットします。mainにマージされると、Github Pagesで自動的に公開されます。
+
+## モデルのイメージ
+
+![image](https://user-images.githubusercontent.com/38308823/138602737-8d4a6706-c0ec-43de-91ff-1938ccff1af5.png)
