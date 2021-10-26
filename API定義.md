@@ -4,7 +4,7 @@ OpenAPI 3.0に則って記述しています。gitで管理しています。（
 ## 確認
 最新のAPI定義は以下から見ることができます。
 
-https://jphacks.github.io/F_2108/reference/voice-tag-api
+https://jphacks.github.io/F_2108/reference/voice-tag-api.html
 
 ## 更新
 redocを利用し、ymlファイルからhtmlファイルを生成しています。ローカルでは`yarn ge-doc`で生成できます。
